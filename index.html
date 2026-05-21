@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Иванов Иван Иванович">
+    <meta name="copyright" content="© 2026 Иванов Иван Иванович">
+    <meta name="creation-date" content="2024-01-15">
+    <meta name="last-modified" content="2026-05-07">
+    <meta name="keywords" content="CS2, Counter-Strike 2, gaming, киберспорт, игрок, статистика, портфолио, шутер, командная игра, тактика, скины, рейтинг, Premier, Competitive, матчи, турниры, FPS, esports, профессиональный игрок, AWP, AK-47">
+    <meta name="description" content="Персональный сайт игрока CS2. Статистика матчей, достижения, игровые скины, контактная информация.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#ff6b00">
+    <meta name="application-name" content="CS2 Player Profile">
+    <meta name="generator" content="VS Code">
+    <title>CS2 Player | Персональный сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="overlay" id="overlay"></div>
+
+    <header class="header" id="header">
+        <div class="container header__container">
+            <div class="logo">
+                <span class="logo__text">CS2</span>
+                <span class="logo__subtitle">Player</span>
+            </div>
+            
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar__header">
+            <span class="sidebar__title">Меню</span>
+            <button class="close-btn" id="closeBtn">&times;</button>
+        </div>
+        <nav class="sidebar__nav">
+            <ul class="sidebar__list">
+                <li class="sidebar__item"><a href="#home" class="sidebar__link active">Главная</a></li>
+                <li class="sidebar__item"><a href="#stats" class="sidebar__link">Статистика</a></li>
+                <li class="sidebar__item"><a href="#weapons" class="sidebar__link">Оружие</a></li>
+                <li class="sidebar__item"><a href="#matches" class="sidebar__link">Матчи</a></li>
+                <li class="sidebar__item"><a href="#profile" class="sidebar__link">Профиль</a></li>
+                <li class="sidebar__item"><a href="#skins" class="sidebar__link">Скины</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="main">
+        <section class="hero" id="home">
+            <div class="hero__bg"></div>
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <div class="hero__badge">Counter-Strike 2</div>
+                    <h1 class="hero__title">
+                        Тактический<br>
+                        <span class="hero__title-accent">Шутер</span>
+                    </h1>
+                    <p class="hero__desc">
+                        Профессиональный подход к Counter-Strike 2. 
+                        Аналитика, статистика и постоянное совершенствование навыков.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#stats" class="btn btn--primary">Моя статистика</a>
+                        <a href="#weapons" class="btn btn--outline">Оружие</a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <div class="hero__card">
+                        <div class="hero__card-rank">Global Elite</div>
+                        <div class="hero__card-rating">15,247</div>
+                        <div class="hero__card-label">Premier Rating</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__scroll">
+                <span>Прокрутите вниз</span>
+                <div class="hero__scroll-line"></div>
+            </div>
+        </section>
+
+        <section class="stats section" id="stats">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__label">Показатели</span>
+                    <h2 class="section__title">Игровая <span class="text-gradient">статистика</span></h2>
+                </div>
+                <div class="stats__grid">
+                    <div class="stat-card stat-card--primary">
+                        <div class="stat-card__icon">🏆</div>
+                        <div class="stat-card__value" data-target="15000">0</div>
+                        <div class="stat-card__label">Premier Rating</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__icon">🎯</div>
+                        <div class="stat-card__value" data-target="1.25">0</div>
+                        <div class="stat-card__label">K/D Ratio</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__icon">✅</div>
+                        <div class="stat-card__value" data-target="54">0</div>
+                        <div class="stat-card__label">Win Rate %</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__icon">🎮</div>
+                        <div class="stat-card__value" data-target="3200">0</div>
+                        <div class="stat-card__label">Всего матчей</div>
+                    </div>
+                </div>
+                <div class="stats__additional">
+                    <div class="progress-card">
+                        <div class="progress-card__header">
+                            <span class="progress-card__title">Headshot %</span>
+                            <span class="progress-card__value">47%</span>
+                        </div>
+                        <div class="progress-card__bar">
+                            <div class="progress-card__fill" style="width: 47%"></div>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-card__header">
+                            <span class="progress-card__title">ADR (Average Damage per Round)</span>
+                            <span class="progress-card__value">82.3</span>
+                        </div>
+                        <div class="progress-card__bar">
+                            <div class="progress-card__fill" style="width: 82%"></div>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-card__header">
+                            <span class="progress-card__title">Rating 2.0</span>
+                            <span class="progress-card__value">1.18</span>
+                        </div>
+                        <div class="progress-card__bar">
+                            <div class="progress-card__fill" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="weapons section" id="weapons">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__label">Арсенал</span>
+                    <h2 class="section__title">Любимое <span class="text-gradient">оружие</span></h2>
+                </div>
+                <div class="weapons__grid">
+                    <div class="weapon-card">
+                        <div class="weapon-card__header">
+                            <span class="weapon-card__category">Снайперская винтовка</span>
+                            <span class="weapon-card__kd">K/D: 1.45</span>
+                        </div>
+                        <h3 class="weapon-card__title">AWP</h3>
+                        <p class="weapon-card__desc">Основное оружие для снайперов. Один выстрел — один труп. Требует точности и хорошего позиционирования.</p>
+                        <div class="weapon-card__stats">
+                            <div class="weapon-stat">
+                                <span class="weapon-stat__label">Урон</span>
+                                <div class="weapon-stat__bar">
+                                    <div class="weapon-stat__fill" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="weapon-stat">
+                                <span class="weapon-stat__label">Точность</span>
+                                <div class="weapon-stat__bar">
+                                    <div class="weapon-stat__fill" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="weapon-card">
+                        <div class="weapon-card__header">
+                            <span class="weapon-card__category">Винтовка</span>
+                            <span class="weapon-card__kd">K/D: 1.28</span>
+                        </div>
+                        <h3 class="weapon-card__title">AK-47</h3>
+                        <p class="weapon-card__desc">Легендарное оружие террористов. Высокий урон, пробивает стены. Требует контроля отдачи.</p>
+                        <div class="weapon-card__stats">
+                            <div class="weapon-stat">
+                                <span class="weapon-stat__label">Урон</span>
+                                <div class="weapon-stat__bar">
+                                    <div class="weapon-stat__fill" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="weapon-stat">
+                                <span class="weapon-stat__label">Точность</span>
+                                <div class="weapon-stat__bar">
+                                    <div class="weapon-stat__fill" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="weapon-card">
+                        <div class="weapon-card__header">
+                            <span class="weapon-card__category">Пистолет</span>
+                            <span class="weapon-card__kd">K/D: 1.15</span>
+                        </div>
+                        <h3 class="weapon-card__title">Deagle</h3>
+                        <p class="weapon-card__desc">Мощный пистолет с высоким уроном. Один выстрел в голову на ближней дистанции.</p>
+                        <div class="weapon-card__stats">
+                            <div class="weapon-stat">
+                                <span class="weapon-stat__label">Урон</span>
+                                <div class="weapon-stat__bar">
+                                    <div class="weapon-stat__fill" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="weapon-stat">
+                                <span class="weapon-stat__label">Точность</span>
+                                <div class="weapon-stat__bar">
+                                    <div class="weapon-stat__fill" style="width: 65%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="matches section" id="matches">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__label">История</span>
+                    <h2 class="section__title">Последние <span class="text-gradient">матчи</span></h2>
+                </div>
+                <div class="matches__grid">
+                    <div class="match-card match-card--win">
+                        <div class="match-card__header">
+                            <span class="match-card__map">Mirage</span>
+                            <span class="match-card__result">Victory 16:12</span>
+                        </div>
+                        <div class="match-card__stats">
+                            <div class="match-stat">
+                                <span class="match-stat__label">K</span>
+                                <span class="match-stat__value">24</span>
+                            </div>
+                            <div class="match-stat">
+                                <span class="match-stat__label">D</span>
+                                <span class="match-stat__value">18</span>
+                            </div>
+                            <div class="match-stat">
+                                <span class="match-stat__label">A</span>
+                                <span class="match-stat__value">5</span>
+                            </div>
+                            <div class="match-stat">
+                                <span class="match-stat__label">ADR</span>
+                                <span class="match-stat__value">85.3</span>
+                            </div>
+                            <div class="match-stat">
+                                <span class="match-stat__label">Rating</span>
+                                <span class="match-stat__value">1.32</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="match-card match-card--loss">
+                        <div class="match-card__header">
+                            <span class="match-card__map">Inferno</span>
+                            <span class="match-card__result">Defeat 13:16</span>
+                        </div>
+                        <div class="match-card__stats">
+                            <div class="match-stat">
+                                <span class="match-stat__label">K</span>
+                                <span class="match-stat__value">19</span>
+                            </div>
+                            <div class="match-stat">
+                                <span class="match-stat__label">D</span>
+                                <span class="match-stat__value">21</span>
+                            </div>
+                            <div class="match-stat">
+                                <span class="match-stat__label">A</span>
+                                <span class="match-stat__value">7</span>
+                            </div>
+                            <div class="match-stat">
+                                <span class="match-stat__label">ADR</span>
+                                <span class="match-stat__value">72.1</span>
+                            </div>
+                            <div class="match-stat">
+                                <span class="match-stat__label">Rating</span>
+                                <span class="match-stat__value">0.95</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="match-card match-card--win">
+                        <div class="match-card__header">
+                            <span class="match-card__map">Dust II</span>
+                            <span class="match-card__result">Victory 16:14</span>
+                        </div>
+                        <div class="match-card__stats">
+                            <div class="match-stat">
+                                <span class="match-stat__label">K</span>
+                                <span class="match-stat__value">28</span>
+                            </div>
+                            <div class="match-stat">
+                                <span class="match-stat__label">D</span>
+                                <span class="match-stat__value">20</span>
+                            </div>
+                            <div class="match-stat">
+                                <span class="match-stat__label">A</span>
+                                <span class="match-stat__value">4</span>
+                            </div>
+                            <div class="match-stat">
+                                <span class="match-stat__label">ADR</span>
+                                <span class="match-stat__value">91.7</span>
+                            </div>
+                            <div class="match-stat">
+                                <span class="match-stat__label">Rating</span>
+                                <span class="match-stat__value">1.45</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="profile section" id="profile">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__label">Профиль игрока</span>
+                    <h2 class="section__title">Обо <span class="text-gradient">мне</span></h2>
+                </div>
+                <div class="profile__content">
+                    <div class="profile__info">
+                        <h3 class="profile__name">Богдан Перепетайло</h3>
+                        <div class="profile__role">AWPer / Entry Fragger</div>
+                        <p class="profile__text">
+                            Играю в Counter-Strike более 8 лет. Специализация — снайперская стрельба, 
+                            entry fragging и тактическое мышление. Текущий рейтинг ~15000 Premier.
+                        </p>
+                        <p class="profile__text">
+                            Анализирую каждый матч, работаю над позиционированием, aim'ом и game sense. 
+                            Постоянно совершенствуюсь и слежу за метой.
+                        </p>
+                        <div class="profile__details">
+                            <div class="profile__detail">
+                                <span class="profile__detail-label">Возраст:</span>
+                                <span class="profile__detail-value">18 лет</span>
+                            </div>
+                            <div class="profile__detail">
+                                <span class="profile__detail-label">Регион:</span>
+                                <span class="profile__detail-value">СНГ</span>
+                            </div>
+                            <div class="profile__detail">
+                                <span class="profile__detail-label">Часов в игре:</span>
+                                <span class="profile__detail-value">3,200+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skins section" id="skins">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__label">Коллекция</span>
+                    <h2 class="section__title">Мои <span class="text-gradient">скины</span></h2>
+                </div>
+                <div class="skins__grid">
+                    <div class="skin-card">
+                        <div class="skin-card__rarity skin-card__rarity--covert">Covert</div>
+                        <h3 class="skin-card__title">AWP | Dragon Lore</h3>
+                        <p class="skin-card__condition">Factory New</p>
+                    </div>
+                    <div class="skin-card">
+                        <div class="skin-card__rarity skin-card__rarity--classified">Classified</div>
+                        <h3 class="skin-card__title">AK-47 | Asiimov</h3>
+                        <p class="skin-card__condition">Field-Tested</p>
+                    </div>
+                    <div class="skin-card">
+                        <div class="skin-card__rarity skin-card__rarity--restricted">Restricted</div>
+                        <h3 class="skin-card__title">M4A4 | Howl</h3>
+                        <p class="skin-card__condition">Minimal Wear</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__text">
+                    <p>&copy; 2026 CS2 Player Profile. Все права защищены.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
